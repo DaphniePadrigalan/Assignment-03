@@ -1,0 +1,5 @@
+A001,Laptop,IT Department,60000
+A002,Office Printer,Admin Department,25000
+A003,Server,IT Department,120000
+A004,Desktop Computer,Finance Department,45000
+A005,Projector,Training Department,52000
