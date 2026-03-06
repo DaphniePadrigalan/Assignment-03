@@ -12,3 +12,4 @@ C:\Users\user\source\repos\Assignment 03\Assignment 03\obj\Debug\net10.0\refint\
 C:\Users\user\source\repos\Assignment 03\Assignment 03\obj\Debug\net10.0\Assignment 03.pdb
 C:\Users\user\source\repos\Assignment 03\Assignment 03\obj\Debug\net10.0\Assignment 03.genruntimeconfig.cache
 C:\Users\user\source\repos\Assignment 03\Assignment 03\obj\Debug\net10.0\ref\Assignment 03.dll
+C:\Users\user\source\repos\Assignment 03\Assignment 03\obj\Debug\net10.0\Assignment 03.sourcelink.json

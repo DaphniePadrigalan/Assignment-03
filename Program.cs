@@ -71,7 +71,7 @@ class Program
                 Console.WriteLine();
 
                 count++;
-                if (count == 3) break; // matches screenshot output
+                if (count == 3) break; 
             }
         }
 
